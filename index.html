@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kudou GTPS — Order BA Live & Jasa Promosi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        discord: '#5865F2',
+                        discordHover: '#4752C4',
+                        gtpsGreen: '#22c55e',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #090d16;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(88, 101, 242, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(34, 197, 94, 0.12) 0px, transparent 50%);
+            min-height: 100vh;
+        }
+        .glass-card {
+            background: rgba(17, 24, 39, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #090d16;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1f2937;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #374151;
+        }
+    </style>
+</head>
+<body class="text-slate-100 antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- Navbar / Header -->
+    <header class="sticky top-0 z-40 glass-card border-b border-slate-800/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 via-purple-500 to-emerald-500 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+                    <span class="font-extrabold text-white text-lg tracking-tighter">K</span>
+                </div>
+                <div>
+                    <h1 class="font-extrabold text-lg sm:text-xl tracking-tight bg-gradient-to-r from-white to-slate-300 bg-clip-text text-transparent">
+                        Kudou GTPS
+                    </h1>
+                    <p class="text-[11px] text-emerald-400 font-medium flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Official BA Live Service
+                    </p>
+                </div>
+            </div>
+
+            <!-- Tombol Join Discord Header -->
+            <a href="https://discord.gg/tB4qnK4WdP" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 bg-discord hover:bg-discordHover text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-all duration-200 shadow-lg shadow-discord/25 hover:scale-[1.02] active:scale-[0.98]">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 127.14 96.36">
+                    <path d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/>
+                </svg>
+                <span>Join Discord</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+        
+        <!-- Hero Section -->
+        <section class="text-center max-w-2xl mx-auto mb-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-300 text-xs font-semibold mb-4">
+                <span>⚡</span> Fast Response & Otomatis Masuk Webhook
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white mb-3">
+                Order BA Live <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-emerald-400">Kudou GTPS</span>
+            </h2>
+            <p class="text-slate-400 text-sm sm:text-base leading-relaxed mb-6">
+                Ramaikan server GTPS kamu sekarang! Atur durasi live sesuai kebutuhan hanya <strong class="text-white">Rp 10.000 / Jam</strong>, bayar via QRIS, dan bukti transfer langsung terkirim otomatis ke server Discord kami.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-3">
+                <a href="#form-order"
+                   class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-sm px-5 py-2.5 rounded-xl transition-all shadow-lg shadow-emerald-500/20">
+                    <span>🎬</span> Order BA Live Sekarang
+                </a>
+                <a href="https://discord.gg/tB4qnK4WdP" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 bg-discord hover:bg-discordHover text-white font-semibold text-sm px-5 py-2.5 rounded-xl transition-all shadow-lg shadow-discord/20">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 127.14 96.36">
+                        <path d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/>
+                    </svg>
+                    <span>Join Komunitas Discord</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Order Section Grid -->
+        <div id="form-order" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            
+            <!-- Kolom Kiri: Form Pemesanan -->
+            <div class="lg:col-span-7 glass-card rounded-2xl p-6 sm:p-8 shadow-2xl">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-6">
+                    <div>
+                        <h3 class="text-lg font-bold text-white">Form Order BA Live</h3>
+                        <p class="text-xs text-slate-400">Isi data server & atur durasi jam live</p>
+                    </div>
+                    <span class="px-3 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-bold">
+                        Rp 10.000 / Jam
+                    </span>
+                </div>
+
+                <div class="space-y-5">
+                    <!-- Input Nama Server -->
+                    <div>
+                        <label for="serverName" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                            Nama Server GTPS <span class="text-rose-400">*</span>
+                        </label>
+                        <input type="text" id="serverName" placeholder="Contoh: KudouPS / IndoGTPS"
+                               oninput="updatePreview()"
+                               class="w-full bg-slate-900/90 border border-slate-700/80 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition-all">
+                    </div>
+
+                    <!-- Input Username Discord Buyer -->
+                    <div>
+                        <label for="discordUser" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                            Username Discord Buyer <span class="text-rose-400">*</span>
+                        </label>
+                        <input type="text" id="discordUser" placeholder="Contoh: kudou_gtps atau @username"
+                               oninput="updatePreview()"
+                               class="w-full bg-slate-900/90 border border-slate-700/80 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition-all">
+                    </div>
+
+                    <!-- Pengatur Durasi Jam -->
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300">
+                                Atur Durasi Order (Jam)
+                            </label>
+                            <span class="text-xs text-slate-400">Minimal 1 Jam</span>
+                        </div>
+
+                        <!-- Kontrol +1 / -1 Jam dan Tombol 1 Jam -->
+                        <div class="bg-slate-900/90 border border-slate-700/80 rounded-2xl p-4">
+                            <div class="flex items-center justify-between gap-3 mb-4">
+                                <button type="button" onclick="changeHours(-1)"
+                                        class="flex-1 bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-rose-300 font-bold py-3 px-4 rounded-xl transition-all active:scale-95 text-sm">
+                                    - 1 Jam
+                                </button>
+
+                                <div class="px-5 py-2.5 bg-slate-950 border border-slate-800 rounded-xl text-center min-w-[110px]">
+                                    <span id="hoursDisplay" class="text-2xl font-extrabold text-white">1</span>
+                                    <span class="text-xs font-semibold text-slate-400 block">Jam</span>
+                                </div>
+
+                                <button type="button" onclick="changeHours(1)"
+                                        class="flex-1 bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-300 font-bold py-3 px-4 rounded-xl transition-all active:scale-95 text-sm">
+                                    + 1 Jam
+                                </button>
+                            </div>
+
+                            <!-- Preset Cepat -->
+                            <div class="grid grid-cols-4 gap-2">
+                                <button type="button" onclick="setHours(1)"
+                                        class="preset-btn py-2 px-2 rounded-lg text-xs font-semibold bg-indigo-500 text-white border border-indigo-400 transition-all">
+                                    1 Jam
+                                </button>
+                                <button type="button" onclick="setHours(3)"
+                                        class="preset-btn py-2 px-2 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition-all">
+                                    3 Jam
+                                </button>
+                                <button type="button" onclick="setHours(5)"
+                                        class="preset-btn py-2 px-2 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition-all">
+                                    5 Jam
+                                </button>
+                                <button type="button" onclick="setHours(10)"
+                                        class="preset-btn py-2 px-2 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition-all">
+                                    10 Jam
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Auto Total Harga -->
+                    <div class="bg-gradient-to-r from-indigo-500/10 via-purple-500/10 to-emerald-500/10 border border-indigo-500/25 rounded-2xl p-5 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs font-medium text-slate-400">Total Pembayaran</p>
+                            <p class="text-xs text-slate-500 mt-0.5"><span id="calcFormula">1 Jam × Rp 10.000</span></p>
+                        </div>
+                        <div class="text-right">
+                            <p id="totalPriceDisplay" class="text-2xl sm:text-3xl font-extrabold text-emerald-400 tracking-tight">
+                                Rp 10.000
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Alert Error Validasi -->
+                    <div id="formError" class="hidden p-3.5 rounded-xl bg-rose-500/15 border border-rose-500/30 text-rose-300 text-xs font-medium">
+                        Harap isi <strong>Nama Server</strong> dan <strong>Username Discord Buyer</strong> terlebih dahulu!
+                    </div>
+
+                    <!-- Tombol Order Utama -->
+                    <button type="button" onclick="openPaymentModal()"
+                            class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-indigo-600 to-emerald-500 hover:from-indigo-500 hover:to-emerald-400 text-white font-extrabold text-base shadow-xl shadow-indigo-500/20 transition-all duration-200 hover:scale-[1.01] active:scale-[0.99] flex items-center justify-center gap-2">
+                        <span>🛒</span>
+                        <span>Order BA Live Sekarang</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Kolom Kanan: Live Preview Format Order & Info -->
+            <div class="lg:col-span-5 space-y-6">
+                <!-- Preview Format Buyer -->
+                <div class="glass-card rounded-2xl p-6 shadow-xl">
+                    <div class="flex items-center justify-between mb-4">
+                        <h4 class="text-sm font-bold text-white flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-indigo-400"></span>
+                            Preview Format Order
+                        </h4>
+                        <span class="text-[11px] font-mono text-slate-400 bg-slate-800/80 px-2.5 py-1 rounded-md">
+                            GTPS Comunity
+                        </span>
+                    </div>
+
+                    <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 font-mono text-xs sm:text-sm text-slate-300 space-y-2 leading-relaxed">
+                        <div class="text-indigo-400 font-bold pb-1 border-b border-slate-800/80">
+                            📋 ORDER BA LIVE — KUDOU GTPS
+                        </div>
+                        <p><span class="text-slate-500">NAMA SERVER     :</span> <span id="prevServer" class="text-white font-semibold">-</span></p>
+                        <p><span class="text-slate-500">TOTAL JAM       :</span> <span id="prevHours" class="text-emerald-400 font-semibold">1 Jam</span></p>
+                        <p><span class="text-slate-500">TOTAL BAYAR     :</span> <span id="prevTotal" class="text-emerald-400 font-semibold">Rp 10.000</span></p>
+                        <p><span class="text-slate-500">USERNAME DC     :</span> <span id="prevDiscord" class="text-white font-semibold">-</span></p>
+                    </div>
+
+                    <p class="text-[11px] text-slate-400 mt-3 leading-relaxed">
+                        *Format di atas beserta foto bukti transfer QRIS akan otomatis terkirim ke channel Discord <strong>GTPS Comunity</strong> setelah kamu menekan konfirmasi pembayaran.
+                    </p>
+                </div>
+
+                <!-- Card Info Langkah Order -->
+                <div class="glass-card rounded-2xl p-6">
+                    <h4 class="text-sm font-bold text-white mb-4">Cara Pemesanan</h4>
+                    <ol class="space-y-3 text-xs text-slate-300">
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-indigo-500/20 text-indigo-300 font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+                            <span>Masukkan <strong>Nama Server</strong>, <strong>Username Discord</strong>, dan pilih durasi jam live.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-indigo-500/20 text-indigo-300 font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+                            <span>Klik tombol <strong>Order BA Live Sekarang</strong> untuk memunculkan kode QRIS pembayaran.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-indigo-500/20 text-indigo-300 font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+                            <span>Scan QRIS <strong>LAPAK FAL, GAMING</strong> sesuai total nominal, lalu upload screenshot bukti transfer.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold flex items-center justify-center shrink-0 mt-0.5">4</span>
+                            <span>Klik <strong>Kirim Bukti TF & Order</strong>, lalu join Discord kami untuk proses jadwal live!</span>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- MODAL PEMBAYARAN QRIS & UPLOAD BUKTI TF -->
+    <div id="paymentModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm overflow-y-auto">
+        <div class="glass-card border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl my-auto relative animate-fadeIn">
+            
+            <!-- Tombol Tutup Modal -->
+            <button type="button" onclick="closePaymentModal()"
+                    class="absolute top-5 right-5 w-8 h-8 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white flex items-center justify-center transition-colors">
+                ✕
+            </button>
+
+            <div class="text-center mb-5">
+                <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 text-xs font-bold mb-2">
+                    Pembayaran QRIS
+                </span>
+                <h3 class="text-xl font-extrabold text-white">Scan QRIS untuk Membayar</h3>
+                <p class="text-xs text-slate-400 mt-1">
+                    Total Tagihan: <strong id="modalTotalAmount" class="text-emerald-400 text-sm">Rp 10.000</strong> (<span id="modalTotalHours">1 Jam</span>)
+                </p>
+            </div>
+
+            <!-- Container Kartu QRIS (LAPAK FAL, GAMING) -->
+            <div class="bg-white rounded-2xl p-4 text-slate-900 shadow-inner mb-5">
+                <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2">
+                    <div class="flex items-center gap-1.5">
+                        <span class="font-black text-base tracking-tighter text-slate-900">QRIS</span>
+                        <span class="text-[9px] leading-tight text-slate-500 font-semibold">QR Code Standar<br>Pembayaran Nasional</span>
+                    </div>
+                    <span class="text-xs font-extrabold text-rose-600">GPN</span>
+                </div>
+
+                <div class="text-center mb-2">
+                    <p class="font-extrabold text-sm tracking-tight text-slate-900">LAPAK FAL, GAMING</p>
+                    <p class="text-[11px] font-mono text-slate-600">NMID: ID1026519441749</p>
+                    <p class="text-[10px] font-bold text-slate-500">A01</p>
+                </div>
+
+                <!-- QR Code Image (Generated exact QR matching LAPAK FAL, GAMING QRIS payload / visual) -->
+                <div class="flex justify-center my-2">
+                    <div class="p-2 bg-white border-2 border-slate-900 rounded-xl">
+                        <img id="qrisImage"
+                             src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&ecc=M&data=00020101021126570011ID.DANA.WWW0118936009153194417490209194417490303UKE51440014ID.CO.QRIS.WWW0215ID10265194417490303UKE5204581553033605802ID5917LAPAK%20FAL%2C%20GAMING6013KAB.%20MALANG6105651556304"
+                             alt="QRIS LAPAK FAL, GAMING"
+                             class="w-48 h-48 sm:w-52 sm:h-52 object-contain">
+                    </div>
+                </div>
+
+                <div class="text-center text-[10px] text-slate-500 mt-2">
+                    <p class="font-bold text-slate-700">SATU QRIS UNTUK SEMUA</p>
+                    <p>Dicetak oleh: 93600914</p>
+                </div>
+            </div>
+
+            <!-- Upload Bukti Transfer -->
+            <div class="mb-5">
+                <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">
+                    Upload Bukti Transfer (Screenshot) <span class="text-rose-400">*</span>
+                </label>
+                
+                <label for="proofFile" id="dropzoneLabel"
+                       class="flex flex-col items-center justify-center w-full h-28 border-2 border-dashed border-slate-700 hover:border-indigo-500 rounded-2xl cursor-pointer bg-slate-900/70 hover:bg-slate-900 transition-all p-3 text-center">
+                    <div id="uploadPlaceholder" class="flex flex-col items-center">
+                        <span class="text-2xl mb-1">📸</span>
+                        <p class="text-xs font-semibold text-slate-300">Klik untuk pilih foto bukti TF</p>
+                        <p class="text-[10px] text-slate-500 mt-0.5">PNG, JPG, JPEG, WEBP (Maks 8MB)</p>
+                    </div>
+                    <div id="uploadPreviewContainer" class="hidden items-center gap-3 w-full">
+                        <img id="proofThumb" src="" alt="Preview Bukti" class="w-16 h-16 object-cover rounded-xl border border-slate-700">
+                        <div class="text-left overflow-hidden flex-1">
+                            <p id="proofFileName" class="text-xs font-bold text-emerald-400 truncate">bukti_tf.jpg</p>
+                            <p class="text-[11px] text-slate-400">Klik lagi untuk ganti foto</p>
+                        </div>
+                    </div>
+                    <input id="proofFile" type="file" accept="image/*" class="hidden" onchange="handleFileSelect(event)">
+                </label>
+            </div>
+
+            <!-- Status / Error Webhook -->
+            <div id="modalAlert" class="hidden mb-4 p-3 rounded-xl text-xs font-medium"></div>
+
+            <!-- Tombol Kirim ke Webhook -->
+            <button type="button" id="submitOrderBtn" onclick="submitOrderToWebhook()"
+                    class="w-full py-3.5 px-5 rounded-xl bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 disabled:cursor-not-allowed text-slate-950 font-extrabold text-sm shadow-lg shadow-emerald-500/25 transition-all flex items-center justify-center gap-2">
+                <span>🚀</span>
+                <span>Kirim Bukti TF & Konfirmasi Order</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- MODAL SUKSES ORDER -->
+    <div id="successModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="glass-card border border-emerald-500/30 rounded-3xl max-w-md w-full p-7 text-center shadow-2xl">
+            <div class="w-16 h-16 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center text-3xl mx-auto mb-4">
+                ✓
+            </div>
+            <h3 class="text-2xl font-extrabold text-white mb-2">Order Berhasil Terkirim!</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-6">
+                Format order beserta bukti transfer kamu sudah terkirim ke webhook <strong>GTPS Comunity</strong>. Silakan gabung ke server Discord kami untuk konfirmasi jadwal live!
+            </p>
+
+            <div class="space-y-3">
+                <a href="https://discord.gg/tB4qnK4WdP" target="_blank" rel="noopener noreferrer"
+                   class="w-full py-3.5 px-5 rounded-xl bg-discord hover:bg-discordHover text-white font-bold text-sm shadow-lg shadow-discord/30 transition-all flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 127.14 96.36">
+                        <path d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/>
+                    </svg>
+                    <span>Join Discord Sekarang</span>
+                </a>
+
+                <button type="button" onclick="closeSuccessModal()"
+                        class="w-full py-3 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold text-xs transition-all">
+                    Tutup & Buat Order Baru
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/80 py-6 mt-12 text-center text-xs text-slate-500">
+        <p>&copy; 2026 <strong class="text-slate-300">Kudou GTPS</strong> — Layanan BA Live & Komunitas GTPS.</p>
+    </footer>
+
+    <script>
+        const PRICE_PER_HOUR = 10000;
+        const WEBHOOK_URL = "https://discord.com/api/webhooks/1579630574316953652/B57cpseI6CYTNI0agz2tQ54TUgDGxBJ6YvE3JjgvZ9h8hJkgumgZYk5vfQDN32jqI9Gt";
+        const WEBHOOK_NAME = "GTPS Comunity";
+
+        let selectedHours = 1;
+        let selectedProofFile = null;
+
+        function formatRupiah(angka) {
+            return 'Rp ' + angka.toLocaleString('id-ID');
+        }
+
+        function changeHours(delta) {
+            selectedHours = Math.max(1, selectedHours + delta);
+            updateUI();
+        }
+
+        function setHours(hours) {
+            selectedHours = Math.max(1, hours);
+            updateUI();
+        }
+
+        function updateUI() {
+            const total = selectedHours * PRICE_PER_HOUR;
+
+            document.getElementById('hoursDisplay').textContent = selectedHours;
+            document.getElementById('calcFormula').textContent = `${selectedHours} Jam × ${formatRupiah(PRICE_PER_HOUR)}`;
+            document.getElementById('totalPriceDisplay').textContent = formatRupiah(total);
+
+            // Update preset button active state
+            document.querySelectorAll('.preset-btn').forEach(btn => {
+                const btnVal = parseInt(btn.textContent);
+                if (btnVal === selectedHours) {
+                    btn.className = "preset-btn py-2 px-2 rounded-lg text-xs font-semibold bg-indigo-500 text-white border border-indigo-400 transition-all";
+                } else {
+                    btn.className = "preset-btn py-2 px-2 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition-all";
+                }
+            });
+
+            updatePreview();
+        }
+
+        function updatePreview() {
+            const server = document.getElementById('serverName').value.trim();
+            const discord = document.getElementById('discordUser').value.trim();
+            const total = selectedHours * PRICE_PER_HOUR;
+
+            document.getElementById('prevServer').textContent = server || '-';
+            document.getElementById('prevHours').textContent = `${selectedHours} Jam`;
+            document.getElementById('prevTotal').textContent = formatRupiah(total);
+            document.getElementById('prevDiscord').textContent = discord || '-';
+        }
+
+        function openPaymentModal() {
+            const server = document.getElementById('serverName').value.trim();
+            const discord = document.getElementById('discordUser').value.trim();
+            const errorBox = document.getElementById('formError');
+
+            if (!server || !discord) {
+                errorBox.classList.remove('hidden');
+                return;
+            }
+            errorBox.classList.add('hidden');
+
+            const total = selectedHours * PRICE_PER_HOUR;
+            document.getElementById('modalTotalAmount').textContent = formatRupiah(total);
+            document.getElementById('modalTotalHours').textContent = `${selectedHours} Jam`;
+            document.getElementById('modalAlert').classList.add('hidden');
+
+            const modal = document.getElementById('paymentModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closePaymentModal() {
+            const modal = document.getElementById('paymentModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function handleFileSelect(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            selectedProofFile = file;
+            document.getElementById('proofFileName').textContent = file.name;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById('proofThumb').src = e.target.result;
+                document.getElementById('uploadPlaceholder').classList.add('hidden');
+                document.getElementById('uploadPreviewContainer').classList.remove('hidden');
+                document.getElementById('uploadPreviewContainer').classList.add('flex');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function showModalAlert(message, isError = true) {
+            const alertBox = document.getElementById('modalAlert');
+            alertBox.textContent = message;
+            alertBox.className = isError
+                ? "mb-4 p-3 rounded-xl text-xs font-medium bg-rose-500/15 border border-rose-500/30 text-rose-300"
+                : "mb-4 p-3 rounded-xl text-xs font-medium bg-emerald-500/15 border border-emerald-500/30 text-emerald-300";
+            alertBox.classList.remove('hidden');
+        }
+
+        async function submitOrderToWebhook() {
+            const server = document.getElementById('serverName').value.trim();
+            const discord = document.getElementById('discordUser').value.trim();
+            const total = selectedHours * PRICE_PER_HOUR;
+            const submitBtn = document.getElementById('submitOrderBtn');
+
+            if (!selectedProofFile) {
+                showModalAlert("Harap upload foto bukti transfer terlebih dahulu sebelum mengirim order!");
+                return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<span class="animate-spin">⏳</span> <span>Mengirim ke Discord...</span>`;
+
+            const orderMessage = [
+                `**📥 ORDER BARU BA LIVE — KUDOU GTPS**`,
+                `━━━━━━━━━━━━━━━━━━━━━━`,
+                `**NAMA SERVER :** ${server}`,
+                `**TOTAL JAM :** ${selectedHours} Jam`,
+                `**TOTAL BAYAR :** ${formatRupiah(total)}`,
+                `**USERNAME DC BUYER :** ${discord}`,
+                `**STATUS :** Menunggu Verifikasi Bukti TF`,
+                `━━━━━━━━━━━━━━━━━━━━━━`
+            ].join('\n');
+
+            const formData = new FormData();
+            const payload = {
+                username: WEBHOOK_NAME,
+                content: orderMessage
+            };
+
+            formData.append('payload_json', JSON.stringify(payload));
+            formData.append('file', selectedProofFile, selectedProofFile.name);
+
+            try {
+                const response = await fetch(WEBHOOK_URL, {
+                    method: 'POST',
+                    body: formData
+                });
+
+                if (response.ok) {
+                    closePaymentModal();
+                    const successModal = document.getElementById('successModal');
+                    successModal.classList.remove('hidden');
+                    successModal.classList.add('flex');
+                } else {
+                    const errText = await response.text();
+                    console.error("Webhook error:", errText);
+                    showModalAlert("Gagal mengirim ke webhook Discord (Status: " + response.status + "). Pastikan link webhook aktif.");
+                }
+            } catch (error) {
+                console.error("Fetch error:", error);
+                showModalAlert("Terjadi kesalahan jaringan saat menghubungi Discord Webhook.");
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `<span>🚀</span> <span>Kirim Bukti TF & Konfirmasi Order</span>`;
+            }
+        }
+
+        function closeSuccessModal() {
+            const successModal = document.getElementById('successModal');
+            successModal.classList.add('hidden');
+            successModal.classList.remove('flex');
+
+            // Reset form
+            document.getElementById('serverName').value = '';
+            document.getElementById('discordUser').value = '';
+            document.getElementById('proofFile').value = '';
+            selectedProofFile = null;
+            document.getElementById('uploadPlaceholder').classList.remove('hidden');
+            document.getElementById('uploadPreviewContainer').classList.add('hidden');
+            document.getElementById('uploadPreviewContainer').classList.remove('flex');
+            setHours(1);
+        }
+
+        // Init
+        updateUI();
+    </script>
+</body>
+</html>
