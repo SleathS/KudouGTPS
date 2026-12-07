@@ -151,6 +151,16 @@
                                class="w-full bg-slate-900/90 border border-slate-700/80 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition-all">
                     </div>
 
+                    <!-- Input Link Discord Server GTPS Buyer -->
+                    <div>
+                        <label for="serverDiscordLink" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                            Link Discord Server GTPS Buyer <span class="text-rose-400">*</span>
+                        </label>
+                        <input type="url" id="serverDiscordLink" placeholder="Contoh: https://discord.gg/namaserver"
+                               oninput="updatePreview()"
+                               class="w-full bg-slate-900/90 border border-slate-700/80 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition-all">
+                    </div>
+
                     <!-- Pengatur Durasi Jam -->
                     <div>
                         <div class="flex items-center justify-between mb-2">
@@ -216,7 +226,7 @@
 
                     <!-- Alert Error Validasi -->
                     <div id="formError" class="hidden p-3.5 rounded-xl bg-rose-500/15 border border-rose-500/30 text-rose-300 text-xs font-medium">
-                        Harap isi <strong>Nama Server</strong> dan <strong>Username Discord Buyer</strong> terlebih dahulu!
+                        Harap isi <strong>Nama Server</strong>, <strong>Username Discord Buyer</strong>, dan <strong>Link Discord Server GTPS</strong> dengan benar!
                     </div>
 
                     <!-- Tombol Order Utama -->
@@ -250,10 +260,12 @@
                         <p><span class="text-slate-500">TOTAL JAM       :</span> <span id="prevHours" class="text-emerald-400 font-semibold">1 Jam</span></p>
                         <p><span class="text-slate-500">TOTAL BAYAR     :</span> <span id="prevTotal" class="text-emerald-400 font-semibold">Rp 10.000</span></p>
                         <p><span class="text-slate-500">USERNAME DC     :</span> <span id="prevDiscord" class="text-white font-semibold">-</span></p>
+                        <p><span class="text-slate-500">SERVER DC       :</span> <span id="prevServerLink" class="text-indigo-400 underline font-semibold">LINK DC SERVER BUYER</span></p>
+                        <p><span class="text-slate-500">STATUS          :</span> <span class="text-emerald-400 font-semibold">Order Masuk</span></p>
                     </div>
 
                     <p class="text-[11px] text-slate-400 mt-3 leading-relaxed">
-                        *Format di atas beserta foto bukti transfer QRIS akan otomatis terkirim ke channel Discord <strong>GTPS Comunity</strong> setelah kamu menekan konfirmasi pembayaran.
+                        *Di webhook Discord, link server akan otomatis berubah menjadi teks <strong>LINK DC SERVER BUYER</strong> yang dapat langsung diklik.
                     </p>
                 </div>
 
@@ -263,7 +275,7 @@
                     <ol class="space-y-3 text-xs text-slate-300">
                         <li class="flex items-start gap-3">
                             <span class="w-5 h-5 rounded-full bg-indigo-500/20 text-indigo-300 font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
-                            <span>Masukkan <strong>Nama Server</strong>, <strong>Username Discord</strong>, dan pilih durasi jam live.</span>
+                            <span>Masukkan <strong>Nama Server</strong>, <strong>Username Discord</strong>, <strong>Link Discord Server</strong>, dan durasi jam live.</span>
                         </li>
                         <li class="flex items-start gap-3">
                             <span class="w-5 h-5 rounded-full bg-indigo-500/20 text-indigo-300 font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
@@ -271,11 +283,11 @@
                         </li>
                         <li class="flex items-start gap-3">
                             <span class="w-5 h-5 rounded-full bg-indigo-500/20 text-indigo-300 font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
-                            <span>Scan QRIS <strong>LAPAK FAL, GAMING</strong> sesuai total nominal, lalu upload screenshot bukti transfer.</span>
+                            <span>Klik gambar QRIS jika ingin memperbesar, bayar sesuai nominal, lalu upload screenshot bukti transfer.</span>
                         </li>
                         <li class="flex items-start gap-3">
                             <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold flex items-center justify-center shrink-0 mt-0.5">4</span>
-                            <span>Klik <strong>Kirim Bukti TF & Order</strong>, lalu join Discord kami untuk proses jadwal live!</span>
+                            <span>Klik <strong>Kirim Bukti TF & Konfirmasi Order</strong>, status otomatis tercatat sebagai <strong>Order Masuk</strong>.</span>
                         </li>
                     </ol>
                 </div>
@@ -311,11 +323,15 @@
                 </div>
 
                 <div class="flex justify-center my-2">
-                    <div class="p-2 bg-white border-2 border-slate-900 rounded-xl">
+                    <div onclick="openQrisZoom()" title="Klik untuk memperbesar QRIS"
+                         class="group relative p-2 bg-white border-2 border-slate-900 rounded-xl cursor-zoom-in overflow-hidden transition-transform hover:scale-[1.02]">
                         <img id="qrisImage"
                              src="qris2.jpg"
                              alt="QRIS LAPAK FAL, GAMING"
                              class="w-48 h-48 sm:w-56 sm:h-56 object-contain">
+                        <div class="absolute inset-x-0 bottom-0 bg-slate-900/80 text-white text-[10px] font-semibold py-1 text-center opacity-90 group-hover:opacity-100 transition-opacity">
+                            🔍 Klik untuk perbesar QRIS
+                        </div>
                     </div>
                 </div>
 
@@ -360,15 +376,30 @@
         </div>
     </div>
 
+    <!-- MODAL ZOOM QRIS FULLSCREEN -->
+    <div id="qrisZoomModal" onclick="closeQrisZoom()"
+         class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-black/90 backdrop-blur-md cursor-zoom-out">
+        <div onclick="event.stopPropagation()" class="relative bg-white rounded-3xl p-5 max-w-sm w-full text-center shadow-2xl cursor-default">
+            <button type="button" onclick="closeQrisZoom()"
+                    class="absolute -top-3 -right-3 w-9 h-9 rounded-full bg-rose-600 hover:bg-rose-500 text-white font-bold shadow-lg flex items-center justify-center transition-colors">
+                ✕
+            </button>
+            <p class="font-extrabold text-base text-slate-900 mb-1">LAPAK FAL, GAMING</p>
+            <p class="text-xs font-mono text-slate-500 mb-3">NMID: ID1026519441749</p>
+            <img src="qris2.jpg" alt="QRIS Zoom" class="w-full h-auto rounded-xl border border-slate-200 mx-auto">
+            <p class="text-xs text-slate-600 font-semibold mt-3">Scan atau screenshot QRIS di atas</p>
+        </div>
+    </div>
+
     <!-- MODAL SUKSES ORDER -->
     <div id="successModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
         <div class="glass-card border border-emerald-500/30 rounded-3xl max-w-md w-full p-7 text-center shadow-2xl">
             <div class="w-16 h-16 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center text-3xl mx-auto mb-4">
                 ✓
             </div>
-            <h3 class="text-2xl font-extrabold text-white mb-2">Order Berhasil Terkirim!</h3>
+            <h3 class="text-2xl font-extrabold text-white mb-2">Order Berhasil Masuk!</h3>
             <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-6">
-                Format order beserta bukti transfer kamu sudah terkirim ke webhook <strong>GTPS Comunity</strong>. Silakan gabung ke server Discord kami untuk konfirmasi jadwal live!
+                Format order beserta bukti transfer kamu sudah masuk ke webhook <strong>GTPS Comunity</strong>. Silakan gabung ke server Discord kami untuk koordinasi live!
             </p>
 
             <div class="space-y-3">
@@ -405,6 +436,13 @@
             return 'Rp ' + angka.toLocaleString('id-ID');
         }
 
+        function normalizeUrl(rawUrl) {
+            const trimmed = rawUrl.trim();
+            if (!trimmed) return '';
+            if (/^https?:\/\//i.test(trimmed)) return trimmed;
+            return 'https://' + trimmed;
+        }
+
         function changeHours(delta) {
             selectedHours = Math.max(1, selectedHours + delta);
             updateUI();
@@ -437,20 +475,23 @@
         function updatePreview() {
             const server = document.getElementById('serverName').value.trim();
             const discord = document.getElementById('discordUser').value.trim();
+            const serverLink = document.getElementById('serverDiscordLink').value.trim();
             const total = selectedHours * PRICE_PER_HOUR;
 
             document.getElementById('prevServer').textContent = server || '-';
             document.getElementById('prevHours').textContent = `${selectedHours} Jam`;
             document.getElementById('prevTotal').textContent = formatRupiah(total);
             document.getElementById('prevDiscord').textContent = discord || '-';
+            document.getElementById('prevServerLink').textContent = serverLink ? 'LINK DC SERVER BUYER' : '-';
         }
 
         function openPaymentModal() {
             const server = document.getElementById('serverName').value.trim();
             const discord = document.getElementById('discordUser').value.trim();
+            const serverLink = document.getElementById('serverDiscordLink').value.trim();
             const errorBox = document.getElementById('formError');
 
-            if (!server || !discord) {
+            if (!server || !discord || !serverLink) {
                 errorBox.classList.remove('hidden');
                 return;
             }
@@ -470,6 +511,18 @@
             const modal = document.getElementById('paymentModal');
             modal.classList.add('hidden');
             modal.classList.remove('flex');
+        }
+
+        function openQrisZoom() {
+            const zoomModal = document.getElementById('qrisZoomModal');
+            zoomModal.classList.remove('hidden');
+            zoomModal.classList.add('flex');
+        }
+
+        function closeQrisZoom() {
+            const zoomModal = document.getElementById('qrisZoomModal');
+            zoomModal.classList.add('hidden');
+            zoomModal.classList.remove('flex');
         }
 
         function handleFileSelect(event) {
@@ -501,6 +554,8 @@
         async function submitOrderToWebhook() {
             const server = document.getElementById('serverName').value.trim();
             const discord = document.getElementById('discordUser').value.trim();
+            const rawServerLink = document.getElementById('serverDiscordLink').value.trim();
+            const formattedServerLink = normalizeUrl(rawServerLink);
             const total = selectedHours * PRICE_PER_HOUR;
             const submitBtn = document.getElementById('submitOrderBtn');
 
@@ -519,7 +574,8 @@
                 `**TOTAL JAM :** ${selectedHours} Jam`,
                 `**TOTAL BAYAR :** ${formatRupiah(total)}`,
                 `**USERNAME DC BUYER :** ${discord}`,
-                `**STATUS :** Menunggu Verifikasi Bukti TF`,
+                `**LINK SERVER :** [LINK DC SERVER BUYER](${formattedServerLink})`,
+                `**STATUS :** Order Masuk`,
                 `━━━━━━━━━━━━━━━━━━━━━━`
             ].join('\n');
 
@@ -564,6 +620,7 @@
 
             document.getElementById('serverName').value = '';
             document.getElementById('discordUser').value = '';
+            document.getElementById('serverDiscordLink').value = '';
             document.getElementById('proofFile').value = '';
             selectedProofFile = null;
             document.getElementById('uploadPlaceholder').classList.remove('hidden');
@@ -571,6 +628,13 @@
             document.getElementById('uploadPreviewContainer').classList.remove('flex');
             setHours(1);
         }
+
+        // Tutup modal zoom dengan tombol ESC
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeQrisZoom();
+            }
+        });
 
         updateUI();
     </script>
