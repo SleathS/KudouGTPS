@@ -40,7 +40,6 @@
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid rgba(255, 255, 255, 0.08);
         }
-        /* Custom scrollbar */
         ::-webkit-scrollbar {
             width: 8px;
         }
@@ -286,7 +285,7 @@
 
     <!-- MODAL PEMBAYARAN QRIS & UPLOAD BUKTI TF -->
     <div id="paymentModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm overflow-y-auto">
-        <div class="glass-card border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl my-auto relative animate-fadeIn">
+        <div class="glass-card border border-slate-700 rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl my-auto relative">
             
             <!-- Tombol Tutup Modal -->
             <button type="button" onclick="closePaymentModal()"
@@ -304,35 +303,24 @@
                 </p>
             </div>
 
-            <!-- Container Kartu QRIS (LAPAK FAL, GAMING) -->
+            <!-- Container Kartu QRIS (qris2.jpg) -->
             <div class="bg-white rounded-2xl p-4 text-slate-900 shadow-inner mb-5">
-                <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-2">
-                    <div class="flex items-center gap-1.5">
-                        <span class="font-black text-base tracking-tighter text-slate-900">QRIS</span>
-                        <span class="text-[9px] leading-tight text-slate-500 font-semibold">QR Code Standar<br>Pembayaran Nasional</span>
-                    </div>
-                    <span class="text-xs font-extrabold text-rose-600">GPN</span>
-                </div>
-
                 <div class="text-center mb-2">
                     <p class="font-extrabold text-sm tracking-tight text-slate-900">LAPAK FAL, GAMING</p>
                     <p class="text-[11px] font-mono text-slate-600">NMID: ID1026519441749</p>
-                    <p class="text-[10px] font-bold text-slate-500">A01</p>
                 </div>
 
-                <!-- QR Code Image (Generated exact QR matching LAPAK FAL, GAMING QRIS payload / visual) -->
                 <div class="flex justify-center my-2">
                     <div class="p-2 bg-white border-2 border-slate-900 rounded-xl">
                         <img id="qrisImage"
-                             src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&ecc=M&data=00020101021126570011ID.DANA.WWW0118936009153194417490209194417490303UKE51440014ID.CO.QRIS.WWW0215ID10265194417490303UKE5204581553033605802ID5917LAPAK%20FAL%2C%20GAMING6013KAB.%20MALANG6105651556304"
+                             src="qris2.jpg"
                              alt="QRIS LAPAK FAL, GAMING"
-                             class="w-48 h-48 sm:w-52 sm:h-52 object-contain">
+                             class="w-48 h-48 sm:w-56 sm:h-56 object-contain">
                     </div>
                 </div>
 
                 <div class="text-center text-[10px] text-slate-500 mt-2">
                     <p class="font-bold text-slate-700">SATU QRIS UNTUK SEMUA</p>
-                    <p>Dicetak oleh: 93600914</p>
                 </div>
             </div>
 
@@ -434,7 +422,6 @@
             document.getElementById('calcFormula').textContent = `${selectedHours} Jam × ${formatRupiah(PRICE_PER_HOUR)}`;
             document.getElementById('totalPriceDisplay').textContent = formatRupiah(total);
 
-            // Update preset button active state
             document.querySelectorAll('.preset-btn').forEach(btn => {
                 const btnVal = parseInt(btn.textContent);
                 if (btnVal === selectedHours) {
@@ -575,7 +562,6 @@
             successModal.classList.add('hidden');
             successModal.classList.remove('flex');
 
-            // Reset form
             document.getElementById('serverName').value = '';
             document.getElementById('discordUser').value = '';
             document.getElementById('proofFile').value = '';
@@ -586,7 +572,6 @@
             setHours(1);
         }
 
-        // Init
         updateUI();
     </script>
 </body>
